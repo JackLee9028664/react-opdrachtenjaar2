@@ -1,3 +1,4 @@
+import Movie from './Navbar'
 const Movielist = () => {
     return (      
         <section>
