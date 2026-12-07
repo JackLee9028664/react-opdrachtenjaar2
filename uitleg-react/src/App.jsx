@@ -14,7 +14,7 @@ useEffect(() => {
 
   return (
     <>
-      <Navbar/>
+
       <h1>hallo world</h1>
     <Movielist/>
     <h2>{Count}</h2>

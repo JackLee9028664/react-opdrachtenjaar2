@@ -58,5 +58,4 @@ Maak een menu-overzicht met gerechten. De data staat klaar in `data.js`.
 - [React - Props](https://meesterjson.nl/cheat-sheet/pages/react/props.html)
 - [React - useState](https://meesterjson.nl/cheat-sheet/pages/react/state.html)
 - [React - Lists & Keys](https://meesterjson.nl/cheat-sheet/pages/react/lists.html)
-
-**Oplevering:** Commit & Push + link inleveren via Canvas
+ uitl

@@ -1,10 +1,12 @@
 import './App.css'
-
+import MenuItem from './components/MenuItem'
+import MenuList from './components/MenuList'
 function App() {
 
   return (
     <>
       <h1>Opdracht 4 - Menu</h1>
+      <MenuList/>
     </>
   )
 }
