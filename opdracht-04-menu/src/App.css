@@ -40,3 +40,59 @@
 .read-the-docs {
   color: #888;
 }
+
+
+
+.menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.menu-item {
+    display: grid;
+    grid-template-columns: 120px 1fr auto;
+    grid-template-areas:
+        "image title price"
+        "image desc desc";
+
+    gap: 8px 10px;
+    align-items: start;
+}
+
+.menu-item img {
+    grid-area: image;
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border: 2px solid #c5a15b;
+    border-radius: 3px;
+}
+
+.menu-item h1 {
+    grid-area: title;
+    font-size: 13px;
+    margin: 0;
+    color: #26384d;
+}
+
+.menu-item h2 {
+    grid-area: price;
+    font-size: 12px;
+    margin: 0;
+    color: #c5a15b;
+}
+
+.menu-item p {
+    grid-area: desc;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #71849a;
+    margin: 0;
+}
+
+.menu-container h1 {
+    letter-spacing: 0.5px;
+}
